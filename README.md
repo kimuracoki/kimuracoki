@@ -28,6 +28,16 @@ I'm a **Web Engineer** passionate about building clean, fast, and delightful web
 
 </div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=6EA8FE&height=60&section=header&text=Projects&fontSize=28&fontColor=ffffff&animation=twinkling" alt="projects section" />
+
+<div align="center">
+
+<a href="https://github.com/kimuracoki/nene"><b>Nene</b></a>: a functional language for UI, with Haskell-style syntax and JSX.<br>
+Compiler, runtime, Vite plugin, language server, and 43 UI components.<br>
+<a href="https://kimuracoki.github.io/nene/">Try the demos in your browser</a>
+
+</div>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=6EA8FE&height=60&section=header&text=Tech%20Stack&fontSize=28&fontColor=ffffff&animation=twinkling" alt="tech stack section" />
 
 <div align="center">
